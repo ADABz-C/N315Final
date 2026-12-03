@@ -1,0 +1,83 @@
+@use "variables" as *;
+
+.footer {
+  padding: 48px 32px 24px;
+  background: $dark;
+  color: #d8dadc;
+
+  &__columns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    max-width: $max-width;
+    margin: 0 auto;
+  }
+
+  &__col {
+    h4 {
+      margin-bottom: 12px;
+      color: $white;
+    }
+
+    a {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+
+      &:hover {
+        color: $white;
+        text-decoration: underline;
+      }
+    }
+
+    p {
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+    }
+  }
+
+  &__form {
+    display: flex;
+    gap: 8px;
+
+    input {
+      flex: 1;
+      min-width: 0;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      font-family: $font;
+    }
+
+    button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 6px;
+      background: $green;
+      color: $white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  }
+
+  &__legal {
+    max-width: $max-width;
+    margin: 32px auto 0;
+    padding-top: 16px;
+    border-top: 1px solid #3a464d;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: $bp-tablet) {
+  .footer__columns {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: $bp-mobile) {
+  .footer__columns {
+    grid-template-columns: 1fr;
+  }
+}

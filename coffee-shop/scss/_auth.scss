@@ -1,0 +1,71 @@
+@use "variables" as *;
+
+.auth {
+  display: flex;
+  justify-content: center;
+  padding: 48px 16px 80px;
+
+  &__form {
+    width: 100%;
+    max-width: 420px;
+    padding: 32px;
+    background: $white;
+    border: 1px solid $border;
+    border-radius: 12px;
+  }
+
+  &__title {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+  }
+
+  &__label {
+    display: block;
+    margin: 14px 0 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+
+  &__input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-family: $font;
+    font-size: 1rem;
+
+    &:focus {
+      outline: 2px solid $green;
+      border-color: $green;
+    }
+  }
+
+  &__message {
+    min-height: 24px;
+    margin: 14px 0 8px;
+    font-size: 0.9rem;
+
+    &--error {
+      color: $red;
+    }
+
+    &--success {
+      color: $green;
+    }
+  }
+
+  &__submit {
+    width: 100%;
+  }
+
+  &__switch {
+    margin-top: 16px;
+    font-size: 0.9rem;
+    text-align: center;
+
+    a {
+      color: $green;
+      font-weight: 600;
+    }
+  }
+}

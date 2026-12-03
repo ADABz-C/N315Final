@@ -1,14 +1,15 @@
 {
-  "name": "coffee-shop",
-  "version": "0.0.0",
-  "private": true,
-  "type": "module",
+  "name": "brewly-coffee-shop",
+  "version": "1.0.0",
+  "description": "N315 Final Project - coffee machine e-commerce website",
+  "main": "app/app.js",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "sass": "sass --watch scss/styles.scss css/styles.css",
+    "build:css": "sass scss/styles.scss css/styles.css --no-source-map --style=expanded",
+    "serve": "live-server"
   },
+  "license": "ISC",
   "devDependencies": {
-    "vite": "^8.4.0"
+    "sass": "^1.108.2"
   }
 }
