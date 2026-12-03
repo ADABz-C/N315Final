@@ -29,7 +29,7 @@ ul {
 
 .section-title {
   font-size: 1.8rem;
-  font-weight: 600;
+  font-weight: 700;
   margin-bottom: 24px;
   text-align: center;
 }
@@ -41,7 +41,7 @@ ul {
   border-radius: 30px;
   font-family: $font;
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 700;
   cursor: pointer;
   text-align: center;
   transition: background 0.2s, color 0.2s;
@@ -52,15 +52,6 @@ ul {
 
     &:hover {
       background: $green-dark;
-    }
-  }
-
-  &--light {
-    background: $white;
-    color: $green;
-
-    &:hover {
-      background: $bg;
     }
   }
 

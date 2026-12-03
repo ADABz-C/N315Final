@@ -3,12 +3,14 @@ import {
   addToCart,
   emptyCart,
   getCartCount,
+  getShopState,
+  setShopState,
 } from "../model/model.js";
 import { listenToAuth, getCurrentUser, signUp, logIn, logOut } from "../model/auth.js";
 import { getBanner } from "../components/banner.js";
 import { getNav } from "../components/nav.js";
 import { getFooter } from "../components/footer.js";
-import { getShopPage } from "../pages/shop.js";
+import { getShopPage, getProductGrid } from "../pages/shop.js";
 import { getCartPage } from "../pages/cart.js";
 import { getLoginPage } from "../pages/login.js";
 import { getSignupPage } from "../pages/signup.js";
@@ -21,13 +23,16 @@ const routes = {
   signup: getSignupPage,
 };
 
+let bannerClosed = false;
+
 const getRouteName = () => {
   const route = window.location.hash.replace("#/", "").replace("#", "");
   return routes[route] ? route : "shop";
 };
 
 function renderLayout() {
-  document.getElementById("header").innerHTML = getBanner() + getNav(getCurrentUser());
+  const banner = bannerClosed ? "" : getBanner();
+  document.getElementById("header").innerHTML = banner + getNav(getCurrentUser());
   document.getElementById("footer").innerHTML = getFooter();
   initNavListeners();
 }
@@ -48,11 +53,26 @@ function updateCartCount() {
   document.getElementById("cartCount").textContent = getCartCount();
 }
 
+function updateProductGrid() {
+  const grid = document.getElementById("productGrid");
+  if (grid) grid.innerHTML = getProductGrid();
+}
+
 function initNavListeners() {
   const accountBtn = document.getElementById("accountBtn");
   const accountMenu = document.getElementById("accountMenu");
   const navToggle = document.getElementById("navToggle");
   const navLinks = document.getElementById("navLinks");
+  const searchForm = document.getElementById("searchForm");
+  const searchInput = document.getElementById("searchInput");
+
+  const bannerClose = document.getElementById("bannerClose");
+  if (bannerClose) {
+    bannerClose.addEventListener("click", () => {
+      bannerClosed = true;
+      bannerClose.closest(".promo-banner").remove();
+    });
+  }
 
   accountBtn.addEventListener("click", (e) => {
     e.stopPropagation();
@@ -71,6 +91,30 @@ function initNavListeners() {
     navLinks.classList.remove("nav__links--open");
   });
 
+  document.getElementById("supportBtn").addEventListener("click", () => {
+    document.querySelector(".footer").scrollIntoView({ behavior: "smooth" });
+  });
+
+  // Search: filters the product grid as you type
+  searchInput.value = getShopState().search;
+  searchInput.addEventListener("input", () => {
+    setShopState({ search: searchInput.value });
+    if (getRouteName() === "shop") {
+      updateProductGrid();
+    } else {
+      window.location.hash = "#/shop";
+    }
+  });
+
+  searchForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (getRouteName() !== "shop") {
+      window.location.hash = "#/shop";
+    } else {
+      document.getElementById("productGrid").scrollIntoView({ behavior: "smooth" });
+    }
+  });
+
   const logoutBtn = document.getElementById("logoutBtn");
   if (logoutBtn) {
     logoutBtn.addEventListener("click", async () => {
@@ -81,13 +125,29 @@ function initNavListeners() {
 }
 
 function initShopListeners() {
-  document.querySelectorAll(".buy-btn").forEach((button) => {
-    button.addEventListener("click", () => {
-      addToCart(button.dataset.id);
-      updateCartCount();
-      button.textContent = "Added!";
-      setTimeout(() => (button.textContent = "Buy Now"), 800);
-    });
+  // Buy Now buttons (one listener on the grid, since the cards get re-drawn)
+  document.getElementById("productGrid").addEventListener("click", (e) => {
+    const button = e.target.closest(".buy-btn");
+    if (!button) return;
+    addToCart(button.dataset.id);
+    updateCartCount();
+    button.textContent = "Added!";
+    setTimeout(() => (button.textContent = "Buy Now"), 800);
+  });
+
+  document.getElementById("typeFilter").addEventListener("change", (e) => {
+    setShopState({ type: e.target.value });
+    updateProductGrid();
+  });
+
+  document.getElementById("priceFilter").addEventListener("change", (e) => {
+    setShopState({ price: e.target.value });
+    updateProductGrid();
+  });
+
+  document.getElementById("sortSelect").addEventListener("change", (e) => {
+    setShopState({ sort: e.target.value });
+    updateProductGrid();
   });
 }
 
@@ -155,10 +215,7 @@ async function initApp() {
   });
 
   // View injection: swap pages without a full reload
-  window.addEventListener("hashchange", () => {
-    if (window.location.hash === "#products") return;
-    renderPage();
-  });
+  window.addEventListener("hashchange", renderPage);
 
   // Re-draw the nav whenever the login state changes
   listenToAuth(() => renderLayout());

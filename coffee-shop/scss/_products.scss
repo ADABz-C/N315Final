@@ -1,42 +1,93 @@
 @use "variables" as *;
 
 .products {
-  max-width: $max-width;
-  margin: 0 auto;
-  padding: 24px 16px 64px;
+  padding-bottom: 64px;
 
   &__grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 24px;
   }
+
+  &__empty {
+    grid-column: 1 / -1;
+    padding: 48px 16px;
+    color: $muted;
+    text-align: center;
+  }
 }
 
 .product-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   padding: 16px;
   background: $white;
-  border: 1px solid $border;
-  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(43, 33, 25, 0.1);
   transition: box-shadow 0.2s, transform 0.2s;
 
   &:hover {
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 24px rgba(43, 33, 25, 0.16);
     transform: translateY(-3px);
+  }
+
+  &__tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 1;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+
+    &--cyan {
+      background: #3fe6e0;
+      color: #033d40;
+    }
+
+    &--green {
+      background: #a9f08d;
+      color: #0d4a1c;
+    }
+
+    &--red {
+      background: #ff7a7a;
+      color: #4d0a0a;
+    }
   }
 
   &__img {
     width: 100%;
     aspect-ratio: 5 / 4;
+    margin: 26px 0 12px;
     object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 12px;
+  }
+
+  &__swatches {
+    display: flex;
+    gap: 12px;
+    min-height: 22px;
+    margin: 0 0 14px 4px;
+  }
+
+  &__swatch {
+    width: 22px;
+    height: 22px;
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    border-radius: 50%;
+
+    &:first-child {
+      box-shadow: 0 0 0 2px $white, 0 0 0 3px $dark;
+    }
   }
 
   &__name {
-    font-size: 1.05rem;
+    font-size: 1rem;
     font-weight: 600;
+    line-height: 1.35;
   }
 
   &__desc {
@@ -47,9 +98,19 @@
   }
 
   &__price {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
     margin-bottom: 12px;
     font-size: 1.2rem;
     font-weight: 700;
+  }
+
+  &__old {
+    color: $muted;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: line-through;
   }
 }
 
@@ -62,6 +123,7 @@
 @media (max-width: $bp-tablet) {
   .products__grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
   }
 }
 

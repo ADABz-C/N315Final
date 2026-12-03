@@ -39,7 +39,8 @@ coffee-shop/
 │   └── signup.js           Create account page
 ├── components/
 │   ├── banner.js           Promotional banner
-│   ├── nav.js              Navigation bar, account menu, cart icon
+│   ├── nav.js              Header: logo, search, account menu, cart icon, links
+│   ├── deals.js            Promo deal tiles
 │   └── footer.js           Footer
 ├── data/
 │   └── products.json       12 coffee machines
@@ -109,7 +110,8 @@ Until the placeholders are replaced, the site still works. The login and sign-up
 
 ## Features Checklist
 
-- Promotional banner, navigation bar, hero, product grid, footer
+- Dismissable promo banner, header with search, deal tiles, hero banner, product grid, footer
+- Working search box, Brew Type and Price filters, and Sort by (Popularity, price, name)
 - 12 products loaded dynamically from `data/products.json`
 - Buy Now buttons, cart icon with live item count
 - Cart page with image, name, price, quantity, total, and Empty Cart button
@@ -117,3 +119,7 @@ Until the placeholders are replaced, the site still works. The login and sign-up
 - Hash routes: `#/shop` (default), `#/cart`, `#/login`, `#/signup`
 - Account icon menu: Login / Create Account when logged out, Logout when logged in
 - Responsive layouts for desktop, tablet, and mobile (hamburger menu on small screens)
+
+## Replacing the Product Images
+
+The `images/` folder contains placeholder pictures named `machine-1.jpg` through `machine-12.jpg`. To use your own photos (for example from Unsplash), save them in `images/` with the same file names, replacing the placeholders. No code changes are needed. Product cards crop images to a 5:4 ratio, so landscape photos around 800x640 px or larger look best.

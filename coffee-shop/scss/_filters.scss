@@ -1,0 +1,58 @@
+@use "variables" as *;
+
+.filters {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0 28px;
+
+  &__select {
+    height: 46px;
+    padding: 0 44px 0 16px;
+    appearance: none;
+    border: 1px solid #8a8580;
+    background: $white url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10'><path d='M1 1l7 7 7-7' fill='none' stroke='%232b2119' stroke-width='2'/></svg>") no-repeat right 14px center / 16px;
+    color: $text;
+    font-family: $font;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+
+    &:focus {
+      outline: 2px solid $green;
+      outline-offset: 1px;
+    }
+
+    &--sort {
+      height: 34px;
+      padding-right: 32px;
+      border: none;
+      background-position: right 4px center;
+      font-weight: 600;
+    }
+  }
+
+  &__sort {
+    display: flex;
+    flex-direction: column;
+    margin-left: auto;
+
+    label {
+      color: $muted;
+      font-size: 0.78rem;
+    }
+  }
+}
+
+@media (max-width: $bp-mobile) {
+  .filters {
+    &__select:not(&__select--sort) {
+      flex: 1 1 100%;
+    }
+
+    &__sort {
+      margin-left: 0;
+    }
+  }
+}

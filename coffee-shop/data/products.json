@@ -3,84 +3,164 @@
     "id": 1,
     "name": "Brewly Mini Single Serve",
     "price": 79.99,
-    "image": "images/machine-1.svg",
+    "oldPrice": 99.99,
+    "type": "Single Serve",
+    "tag": "20% OFF - BREWDEAL",
+    "tagStyle": "cyan",
+    "colors": [
+      "#1f1f1f",
+      "#d9d4cf"
+    ],
+    "image": "images/machine-1.jpg",
     "description": "Ultra-compact pod brewer that fits any countertop."
   },
   {
     "id": 2,
     "name": "Brewly Classic Pod Brewer",
     "price": 119.99,
-    "image": "images/machine-2.svg",
+    "oldPrice": 139.99,
+    "type": "Single Serve",
+    "tag": "SALE - NO COUPON REQUIRED",
+    "tagStyle": "green",
+    "colors": [
+      "#9a9a9a"
+    ],
+    "image": "images/machine-2.jpg",
     "description": "Our everyday single serve brewer with 3 cup sizes."
   },
   {
     "id": 3,
     "name": "Brewly Duo Carafe + Pod",
     "price": 199.99,
-    "image": "images/machine-3.svg",
+    "oldPrice": 234.99,
+    "type": "Single Serve & Carafe",
+    "tag": "15% OFF - BREWDEAL",
+    "tagStyle": "cyan",
+    "colors": [
+      "#1f1f1f",
+      "#d9d4cf"
+    ],
+    "image": "images/machine-3.jpg",
     "description": "Brew a single cup or a full carafe from one machine."
   },
   {
     "id": 4,
     "name": "Brewly Smart Wi-Fi Brewer",
     "price": 169.99,
-    "image": "images/machine-4.svg",
+    "type": "Single Serve",
+    "colors": [
+      "#8aa0a8",
+      "#6f625c",
+      "#c9b79c"
+    ],
+    "image": "images/machine-4.jpg",
     "description": "Schedule and start your brew from your phone."
   },
   {
     "id": 5,
     "name": "Brewly Compact Travel Brewer",
     "price": 59.99,
-    "image": "images/machine-5.svg",
+    "oldPrice": 79.99,
+    "type": "Single Serve",
+    "tag": "SALE - NO COUPON REQUIRED",
+    "tagStyle": "green",
+    "colors": [
+      "#1f1f1f",
+      "#f2f0ec",
+      "#e3c9cf"
+    ],
+    "image": "images/machine-5.jpg",
     "description": "Small and light, perfect for dorms and desks."
   },
   {
     "id": 6,
     "name": "Brewly Iced Brew Machine",
     "price": 139.99,
-    "image": "images/machine-6.svg",
+    "type": "Single Serve",
+    "colors": [
+      "#1f1f1f",
+      "#2f5d8a"
+    ],
+    "image": "images/machine-6.jpg",
     "description": "Brews hot or over-ice coffee that stays bold."
   },
   {
     "id": 7,
     "name": "Brewly Barista Espresso",
     "price": 249.99,
-    "image": "images/machine-7.svg",
+    "type": "Espresso",
+    "tag": "BEST SELLER",
+    "tagStyle": "red",
+    "colors": [
+      "#b9bcc1",
+      "#1f1f1f"
+    ],
+    "image": "images/machine-7.jpg",
     "description": "15-bar pump pressure and a built-in milk frother."
   },
   {
     "id": 8,
     "name": "Brewly Grind & Brew",
     "price": 229.99,
-    "image": "images/machine-8.svg",
+    "type": "Carafe",
+    "colors": [
+      "#1f1f1f"
+    ],
+    "image": "images/machine-8.jpg",
     "description": "Fresh-grinds whole beans right before every pot."
   },
   {
     "id": 9,
     "name": "Brewly Eight-Cup Drip",
     "price": 89.99,
-    "image": "images/machine-9.svg",
+    "oldPrice": 109.99,
+    "type": "Carafe",
+    "tag": "SALE - NO COUPON REQUIRED",
+    "tagStyle": "green",
+    "colors": [
+      "#1f1f1f",
+      "#d9d4cf"
+    ],
+    "image": "images/machine-9.jpg",
     "description": "Classic programmable drip coffee maker with glass carafe."
   },
   {
     "id": 10,
     "name": "Brewly Slim Pod Brewer",
     "price": 99.99,
-    "image": "images/machine-10.svg",
+    "type": "Single Serve",
+    "colors": [
+      "#7a1f2b",
+      "#222222"
+    ],
+    "image": "images/machine-10.jpg",
     "description": "Narrow footprint with a removable 40 oz reservoir."
   },
   {
     "id": 11,
     "name": "Brewly Office Pro",
     "price": 329.99,
-    "image": "images/machine-11.svg",
+    "type": "Commercial",
+    "tag": "NEW",
+    "tagStyle": "cyan",
+    "colors": [
+      "#2f3e46"
+    ],
+    "image": "images/machine-11.jpg",
     "description": "High-volume brewer built for offices and busy kitchens."
   },
   {
     "id": 12,
     "name": "Brewly Cold Brew System",
     "price": 149.99,
-    "image": "images/machine-12.svg",
+    "type": "Cold Brew",
+    "tag": "LIMITED TIME",
+    "tagStyle": "red",
+    "colors": [
+      "#16324f",
+      "#e8e6e1"
+    ],
+    "image": "images/machine-12.jpg",
     "description": "Smooth, low-acid cold brew ready in minutes."
   }
 ]
