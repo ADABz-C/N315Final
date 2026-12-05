@@ -1,18 +1,14 @@
-// ============================================================
-// FIREBASE CONFIGURATION  <-- PASTE YOUR FIREBASE CONFIG HERE
-// ------------------------------------------------------------
-// Firebase Console > Project settings (gear icon) > General >
-// "Your apps" > Web app > SDK setup and configuration > Config.
-// Replace every "YOUR_..." placeholder below with your own values.
-// ============================================================
+
 export const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.appspot.com",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID",
+  apiKey: "AIzaSyC8CZXtApTTiqZ2Fv5XRbgD9m0tE3ACmKg",
+  authDomain: "n315-bd101.firebaseapp.com",
+  projectId: "n315-bd101",
+  storageBucket: "n315-bd101.firebasestorage.app",
+  messagingSenderId: "658182927800",
+  appId: "1:658182927800:web:74272eafb683f34d90cb4d",
+  measurementId: "G-PXTWY55XL4"
 };
+
 
 // Returns true once the placeholders have been replaced.
 export const isFirebaseConfigured = () =>
