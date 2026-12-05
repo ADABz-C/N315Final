@@ -48,7 +48,7 @@ function renderPage() {
   if (routeName === "signup") initSignupListeners();
 }
 
-// ---------- Listeners ----------
+// Listeners 
 function updateCartCount() {
   document.getElementById("cartCount").textContent = getCartCount();
 }
@@ -202,7 +202,7 @@ function initSignupListeners() {
   });
 }
 
-// ---------- Start the app ----------
+//Start the app
 async function initApp() {
   await loadProducts();
   renderLayout();
