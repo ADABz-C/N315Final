@@ -6,7 +6,8 @@
   "scripts": {
     "sass": "sass --watch scss/styles.scss css/styles.css",
     "build:css": "sass scss/styles.scss css/styles.css --no-source-map --style=expanded",
-    "serve": "live-server"
+    "serve": "live-server",
+    "build": "node build.js"
   },
   "license": "ISC",
   "devDependencies": {

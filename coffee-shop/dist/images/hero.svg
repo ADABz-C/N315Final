@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" role="img" aria-label="Coffee maker with a red mug and gift boxes">
+<ellipse cx="290" cy="236" rx="215" ry="22" fill="#2a6648"/>
+<ellipse cx="290" cy="228" rx="215" ry="22" fill="#357a58"/>
+<rect x="120" y="168" width="64" height="58" fill="#9fcdb0"/><rect x="148" y="168" width="8" height="58" fill="#e9f5ee"/><rect x="120" y="192" width="64" height="8" fill="#e9f5ee"/>
+<rect x="408" y="156" width="80" height="70" fill="#7fbf9a"/><rect x="442" y="156" width="8" height="70" fill="#e9f5ee"/><rect x="408" y="184" width="80" height="8" fill="#e9f5ee"/>
+<rect x="370" y="96" width="22" height="130" rx="8" fill="#f1f1ee"/><rect x="366" y="90" width="30" height="16" rx="6" fill="#d8d8d3"/>
+<rect x="244" y="24" width="96" height="176" rx="10" fill="#c9ccd0"/>
+<rect x="238" y="24" width="108" height="46" rx="10" fill="#aeb2b8"/>
+<rect x="252" y="38" width="44" height="6" rx="3" fill="#3a3f45"/><circle cx="322" cy="46" r="6" fill="#3a3f45"/>
+<rect x="230" y="198" width="124" height="16" rx="4" fill="#555a60"/>
+<path d="M262 148 h56 l-6 50 h-44z" fill="#c8102e"/>
+<path d="M318 158 q20 3 15 22 q-3 9 -15 8" fill="none" stroke="#c8102e" stroke-width="6"/>
+<rect x="266" y="154" width="48" height="8" fill="#4b2e1e"/>
+<ellipse cx="214" cy="222" rx="34" ry="8" fill="#f1f1ee"/><path d="M190 214 h48 l-4 -22 h-40z" fill="#d9b48f"/>
+</svg>

@@ -1,0 +1,167 @@
+
+[
+  {
+    "id": 1,
+    "name": "Brewly Mini Single Serve",
+    "price": 79.99,
+    "oldPrice": 99.99,
+    "type": "Single Serve",
+    "tag": "20% OFF - BREWDEAL",
+    "tagStyle": "cyan",
+    "colors": [
+      "#1f1f1f",
+      "#d9d4cf"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/K-Mini-Plus-Coffee-Maker_en_general?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "Ultra-compact pod brewer that fits any countertop."
+  },
+  {
+    "id": 2,
+    "name": "Brewly Classic Pod Brewer",
+    "price": 119.99,
+    "oldPrice": 139.99,
+    "type": "Single Serve",
+    "tag": "SALE - NO COUPON REQUIRED",
+    "tagStyle": "green",
+    "colors": [
+      "#9a9a9a"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/K50-Coffee-Maker_5000345253?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "Our everyday single serve brewer with 3 cup sizes."
+  },
+  {
+    "id": 3,
+    "name": "Brewly Duo Carafe + Pod",
+    "price": 199.99,
+    "oldPrice": 234.99,
+    "type": "Single Serve & Carafe",
+    "tag": "15% OFF - BREWDEAL",
+    "tagStyle": "cyan",
+    "colors": [
+      "#1f1f1f",
+      "#d9d4cf"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/K-Duo-hot-and-iced-Single-Serve-Carafe-Coffee-Maker-Gen2_5000396548?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "Brew a single cup or a full carafe from one machine."
+  },
+  {
+    "id": 4,
+    "name": "Brewly Smart Wi-Fi Brewer",
+    "price": 169.99,
+    "type": "Single Serve",
+    "colors": [
+      "#8aa0a8",
+      "#6f625c",
+      "#c9b79c"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/K-Cafe-SMART-Coffee-Latte-Cappuccino-Maker_5000365485?fmt=png-alpha&wid=575",
+    "description": "Schedule and start your brew from your phone."
+  },
+  {
+    "id": 5,
+    "name": "Brewly Compact Travel Brewer",
+    "price": 59.99,
+    "oldPrice": 79.99,
+    "type": "Single Serve",
+    "tag": "SALE - NO COUPON REQUIRED",
+    "tagStyle": "green",
+    "colors": [
+      "#1f1f1f",
+      "#f2f0ec",
+      "#e3c9cf"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/Keurig-Mini-Mate-Plus_5000390178?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "Small and light, perfect for dorms and desks."
+  },
+  {
+    "id": 6,
+    "name": "Brewly Iced Brew Machine",
+    "price": 139.99,
+    "type": "Single Serve",
+    "colors": [
+      "#1f1f1f",
+      "#2f5d8a"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/k-iced-plus-single-serve-coffee-maker_en_general?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "Brews hot or over-ice coffee that stays bold."
+  },
+  {
+    "id": 7,
+    "name": "Brewly Barista Espresso",
+    "price": 249.99,
+    "type": "Espresso",
+    "tag": "BEST SELLER",
+    "tagStyle": "red",
+    "colors": [
+      "#b9bcc1",
+      "#1f1f1f"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/K-Crema-Coffee-Maker_5000380920?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "15-bar pump pressure and a built-in milk frother."
+  },
+  {
+    "id": 8,
+    "name": "Brewly Grind & Brew",
+    "price": 229.99,
+    "type": "Carafe",
+    "colors": [
+      "#1f1f1f"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/K-Elite-Single-Serve-Coffee-Maker_5000359833_swatch?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "Fresh-grinds whole beans right before every pot."
+  },
+  {
+    "id": 9,
+    "name": "Brewly Eight-Cup Drip",
+    "price": 89.99,
+    "oldPrice": 109.99,
+    "type": "Carafe",
+    "tag": "SALE - NO COUPON REQUIRED",
+    "tagStyle": "green",
+    "colors": [
+      "#1f1f1f",
+      "#d9d4cf"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/K-Duo-hot-and-iced-Single-Serve-Carafe-Coffee-Maker-Gen2_5000396548?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "Classic programmable drip coffee maker with glass carafe."
+  },
+  {
+    "id": 10,
+    "name": "Brewly Slim Pod Brewer",
+    "price": 99.99,
+    "type": "Single Serve",
+    "colors": [
+      "#7a1f2b",
+      "#222222"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/K-Express-Single-Serve-Coffee-Maker_en_general?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "Narrow footprint with a removable 40 oz reservoir."
+  },
+  {
+    "id": 11,
+    "name": "Brewly Office Pro",
+    "price": 329.99,
+    "type": "Commercial",
+    "tag": "NEW",
+    "tagStyle": "cyan",
+    "colors": [
+      "#2f3e46"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/K1550_BOI%20Alt%20Images_Alt%201?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "High-volume brewer built for offices and busy kitchens."
+  },
+  {
+    "id": 12,
+    "name": "Brewly Cold Brew System",
+    "price": 149.99,
+    "type": "Cold Brew",
+    "tag": "LIMITED TIME",
+    "tagStyle": "red",
+    "colors": [
+      "#16324f",
+      "#e8e6e1"
+    ],
+    "image": "https://images.keurig.com/is/image/keurig/K-Brew-and-Chill-Single-Serve-Coffee-Maker_en_general?dpr=off&fmt=jpg&hei=668&wid=668",
+    "description": "Smooth, low-acid cold brew ready in minutes."
+  }
+]
