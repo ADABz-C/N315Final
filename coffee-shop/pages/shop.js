@@ -6,6 +6,9 @@ import {
 } from "../model/model.js";
 import { getDeals } from "../components/deals.js";
 
+
+const HERO_IMAGE_URL = "https://images.keurig.com/is/image/keurig/1130cm-clpheader-desktop?wid=1400&fmt=jpg&qlt=90,1";
+
 const getSwatches = (colors = []) => `
   <div class="product-card__swatches" aria-hidden="true">
     ${colors
@@ -75,12 +78,7 @@ export const getShopPage = () => {
     ${getDeals()}
     <div class="shop">
       <section class="hero">
-        <div class="hero__content">
-          <span class="hero__tag">Cyber Week Savings</span>
-          <h1 class="hero__title">Up to 50% off coffee makers</h1>
-          <p class="hero__fine">Details apply. Ends 12/31.</p>
-        </div>
-        <img class="hero__img" src="images/hero.svg" alt="Coffee maker with a red mug and gift boxes" />
+        <img class="hero__img" src="${HERO_IMAGE_URL}" alt="Cyber Week Savings: up to 50% off coffee makers" />
       </section>
 
       <div class="filters">

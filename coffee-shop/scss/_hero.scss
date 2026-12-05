@@ -6,73 +6,16 @@
   padding: 0 16px;
 }
 
+// Hero is a single banner image that scales with the page width
 .hero {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  min-height: 260px;
   margin-top: 12px;
-  padding: 0 48px;
   background: $green-deep;
-  color: $white;
+  line-height: 0;
   overflow: hidden;
 
-  &__content {
-    flex: 1 1 55%;
-    padding: 32px 0;
-  }
-
-  &__tag {
-    display: inline-block;
-    margin-bottom: 14px;
-    padding: 6px 12px;
-    border-radius: 4px;
-    background: $yellow;
-    color: $dark;
-    font-size: 0.8rem;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-  }
-
-  &__title {
-    font-size: clamp(1.9rem, 4.2vw, 3.2rem);
-    font-weight: 800;
-    line-height: 1.1;
-    letter-spacing: -0.5px;
-  }
-
-  &__fine {
-    margin-top: 16px;
-    font-size: 0.75rem;
-    font-weight: 600;
-  }
-
   &__img {
-    flex: 0 0 42%;
-    max-width: 520px;
+    display: block;
+    width: 100%;
     height: auto;
-    align-self: flex-end;
-  }
-}
-
-@media (max-width: $bp-tablet) {
-  .hero {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0;
-    padding: 0 20px;
-
-    &__content {
-      padding: 28px 0 0;
-    }
-
-    &__img {
-      flex: none;
-      width: 100%;
-      max-width: 420px;
-      align-self: center;
-    }
   }
 }
